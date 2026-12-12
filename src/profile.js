@@ -32,6 +32,17 @@ export const experience = [
     stack: ['Python', 'SQL', 'REST APIs', 'AI agents', 'SLM fine-tuning'],
   },
   {
+    company: 'M Bank', role: 'System Maintenance / Automation Intern', focus: 'System log analysis & anomaly detection', period: 'Jun — Aug 2026',
+    description: 'Paid internship through the MCS Internship program, focusing on system maintenance, log analysis and automation.',
+    highlights: [
+      'Analyzed system logs to identify abnormal patterns.',
+      'Developed an Isolation Forest-based anomaly detection tool.',
+      'Wrote scripts for detailed anomaly analysis and root-cause identification.',
+      'Reported analytical findings to the system support team.',
+    ],
+    stack: ['Python', 'Drain3', 'Word2Vec', 'Isolation Forest', 'Log analysis'],
+  },
+  {
     company: 'E-Mongol Academy', role: 'Backend Developer Intern', focus: 'Backend engineering', period: 'Internship',
     description: 'Contributed backend features to a property management system under the guidance of senior developers.',
     highlights: ['Implemented secure backend functionality using Java, Spring Boot and JWT authentication.'],
@@ -78,8 +89,6 @@ export const skills = [
 ]
 
 export const achievements = [
-  ['MUST Mathematical Olympiad', 'Finalist; 15th among final competitors, 5th among SICT participants.'],
-  ['Mensa Mongolia', 'Member since July 2024.'],
   ['Best Graduate Award', 'School-level award.'],
   ['School Mathematics Olympiad', '1st place in Grades 7 and 12.'],
   ['EnglishScore', 'C1 overall, score 510.'],
