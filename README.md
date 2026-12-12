@@ -1,16 +1,38 @@
-# React + Vite
+# Orgil Batbileg / CV
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MAD / independent mind — a personal portfolio for Orgil Batbileg (`mad-osohito`), a software engineering graduate working in machine learning, computer vision and data analytics.
 
-Currently, two official plugins are available:
+## Development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Requires Node.js 20.19+ or 22.12+ (Vite 7).
 
-## React Compiler
+```sh
+npm ci
+npm run dev
+npm run lint
+npm run build
+npm run preview
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The production build is written to `dist/`. Existing Vercel deployment settings for React/Vite can be retained.
 
-## Expanding the ESLint configuration
+## Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `src/profile.js` — profile links, experience, projects, technical skills and achievements.
+- `src/App.jsx` — React components and page structure.
+- `src/App.css` — responsive layouts, themes and print styles.
+- `src/index.css` — base styles.
+
+Features include an original mathematical orbit illustration, reduced-motion support, an independent editorial visual identity, a dark/light theme switch, accessible keyboard navigation, responsive mobile navigation, and a print-friendly CV via the browser's print dialog. No new dependencies, remote font requests, or backend services.
+
+## Content notes
+
+Professional project descriptions intentionally exclude proprietary source code, datasets and internal performance metrics. The thesis evaluation values are supplied by the portfolio owner and should be verified before publication. Graduate study is described as coursework pending confirmation of current degree status. Review employer names, dates, metrics, and public contact links before deploying.
+
+The repository is publicly viewable; no open-source license is asserted. Add a license only after the owner chooses one.
+
+## MAD / Controlled Chaos
+
+Crimson brutalism meets cinematic minimalism. The hero renders a real Lorenz attractor with a fourth-order Runge–Kutta solver, canvas projection, pointer response, and animation paused when offscreen or when the tab is hidden. Scroll reveals and progress use browser APIs; reduced-motion preferences disable decorative motion. No new runtime dependencies.
+
+Use Node.js 22.12+ (24 LTS recommended), or 20.19+ if remaining on Node 20. `npm ci`, then `npm run dev`. Run `npm run lint` and `npm run build` before deployment.
